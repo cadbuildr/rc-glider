@@ -1,0 +1,17 @@
+[project]
+name = "rc-glider"
+version = "0.1.0"
+description = "A complete 1 m NACA 2412 RC glider, sized by the design rules, as parametric CADbuildr code."
+requires-python = ">=3.10"
+dependencies = [
+    "cadbuildr-foundation>=0.4.0,<0.5.0",
+    "cadbuildr-stdlib>=0.5.0",
+    "cadbuildr-robotics>=0.1.0",
+    "cadbuildr-fluids>=0.1.0",
+]
+
+[tool.cadbuildr.dependencies]
+cadbuildr-foundation = ">=0.4.0,<0.5.0"
+cadbuildr-stdlib = ">=0.5.0"
+cadbuildr-robotics = ">=0.1.0"
+cadbuildr-fluids = ">=0.1.0"

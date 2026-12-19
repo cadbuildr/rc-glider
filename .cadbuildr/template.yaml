@@ -1,0 +1,29 @@
+# Workshop template configuration for rc-glider.
+models:
+  glider:
+    title: Complete 1 m RC Glider
+    file: main.py
+    description: Complete NACA 2412 hand-launch RC glider sized by Drela design rules with 10% static margin
+  pod-open:
+    title: Open Pod & Radio Bay
+    file: views/pod_open.py
+    description: Fibreglass pod without canopy hatch showing lite-ply servo tray, Archer R4 receiver, two SG90 servos, 4xAAA NiMH pack, and lead ballast
+  wing:
+    title: Tapered NACA 2412 Wing
+    file: views/wing.py
+    description: 1000 mm span NACA 2412 foam wing panel (140 mm root chord, 0.6 taper) with carbon spar cap and dihedral
+  tail:
+    title: Fuselage Pod & Tail Empennage
+    file: views/tail.py
+    description: Pod with 8 x 6 mm carbon boom, balsa stabilizer, fin, hinged elevator and rudder, and nylon control horns
+
+guidance: |
+  Top-level design inputs (`SECTION`, `SPAN`, `ROOT_CHORD`, `TAPER`, `LENGTH`,
+  `WING_LE_X`, `POD_D`, `BOOM`, `SERVO`, `RECEIVER`, `PACK`, `DESIGN_CL`,
+  `HATCH`) live in `main.py`. Project-specific parts (`GliderPod`, `PodHatch`,
+  `ServoTray`, `NoseBallast`) live in `glider/pod.py`, internal radio station
+  layout lives in `glider/layout.py`, interface-based assembly helpers live in
+  `glider/assemble.py`, and mass budget, nose ballast sizing, and flight checks
+  live in `glider/balance.py`. Aerodynamic blocks and sizing rules come from
+  `cadbuildr-fluids`, RC gear from `cadbuildr-robotics`, fasteners from
+  `cadbuildr-stdlib`, and core geometry from `cadbuildr-foundation`.

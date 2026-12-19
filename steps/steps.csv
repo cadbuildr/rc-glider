@@ -1,0 +1,8 @@
+step,title,stage,tools,photo
+1,Cut tapered NACA 2412 foam wing panels (1000 mm span / 140 mm root chord / 0.6 taper) / bond carbon SparCap and set dihedral joint,Wing,Hot-wire cutter; epoxy; sanding block,
+2,Cut 2 mm lite-ply ServoTray with receiver bay and twin SG90 servo pockets,Fuselage,Scroll saw or laser cutter; hobby knife,
+3,Install 4.8 V 4xAAA NiMH pack in nose bay / bond ServoTray inside GliderPod / mount Archer R4 receiver and two SG90 servos with 7 mm cross horns,Radio,Epoxy; small Phillips screwdriver,
+4,Bond 8 x 6 mm CarbonBoom 40 mm into GliderPod boom socket and check alignment,Fuselage,Epoxy; alignment jig,
+5,Cut and hinge balsa Stabilizer / Elevator / Fin / Rudder / glue nylon ControlHorns and mount empennage to CarbonBoom tail seat,Tail,Hobby knife; hinge tape; CA glue,
+6,Route rudder and elevator wire Pushrods in nylon sleeves from servo horns through pod tail-cone exits along boom to control horns,Controls,Pliers; CA glue,
+7,Bolt WingPanel to pod wing saddle with two nylon M4 x 20 mm bolts / install computed lead NoseBallast to set 10% static margin CG and fit PodHatch,Final Assembly,Scale; CG balancer; screwdriver,images/iso.png

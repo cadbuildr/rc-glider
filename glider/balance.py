@@ -10,8 +10,8 @@ from __future__ import annotations
 from typing import Dict, List, Tuple
 
 from cadbuildr.foundation import Assembly
-from cadbuildr.fluids import PlaneLayout, aircraft, ballast_for_cg
-from cadbuildr.fluids.rc_parts import FOAM_WING_AREAL_EST
+from cadbuildr.fluids.models import PlaneLayout, aircraft, ballast_for_cg
+from cadbuildr.fluids.models.rc_parts import FOAM_WING_AREAL_EST
 from cadbuildr.robotics.rc import LEAD_BEND_EST, RC_RECEIVERS
 from cadbuildr.robotics.servos import SERVOS
 
@@ -33,7 +33,7 @@ def mass_budget(
     return [
         ("pod shell", pod.mass_g, 0.55 * pod.length),
         ("wing (foam, film)", geo.area * FOAM_WING_AREAL_EST,
-         xw + geo.x_mac_le + 0.4 * geo.mac),
+         xw + geo.x_mac_le + 0.4 * geo.mac_chord),
         ("spar cap", spar.mass_g, xw + 0.25 * geo.root_chord),
         ("boom", tail.boom.mass_g, x_boom + tail.boom.length / 2.0),
         ("stabiliser + elevator", tail.stab.mass_g + tail.elevator.mass_g,

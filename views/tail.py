@@ -1,6 +1,6 @@
 """3D view: carbon tail boom, balsa stabilizer, fin, hinged elevator, rudder, and control horns."""
 from cadbuildr.foundation import Assembly, show
-from cadbuildr.fluids import size_layout
+from cadbuildr.fluids.models import size_layout
 
 from glider import add_pod, add_tail, radio_layout
 

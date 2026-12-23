@@ -1,6 +1,7 @@
 """3D view: 1 m NACA 2412 tapered foam wing panel with carbon spar cap."""
 from cadbuildr.foundation import Assembly, show
-from cadbuildr.fluids import SparCap, WingPanel, size_layout
+from cadbuildr.fluids import WingPanel
+from cadbuildr.fluids.models import SparCap, size_layout
 
 SECTION, SPAN, ROOT_CHORD, TAPER = "2412", 1000, 140, 0.6
 LENGTH, WING_LE_X = 800, 150
@@ -20,6 +21,7 @@ wing = WingPanel(**kw)
 wing.paint("#f1efe7")
 wing_assy.ground(wing)
 spar = SparCap(**kw)
-wing_assy.connect(spar.interface("mount"), wing.interface("mount"))
+# Same planform, same frame: the cap sits in place on the wing, as in main.py.
+wing_assy.add_component(spar)
 
 show(wing_assy)

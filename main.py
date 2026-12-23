@@ -24,7 +24,7 @@ Run it with Play in CADbuildr Prototype, or ``python main.py``.
 """
 
 from cadbuildr.foundation import Assembly, show
-from cadbuildr.fluids import size_layout
+from cadbuildr.fluids.models import size_layout
 
 from glider import (
     add_ballast,

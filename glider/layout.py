@@ -10,7 +10,7 @@ from __future__ import annotations
 import math
 from dataclasses import dataclass
 
-from cadbuildr.fluids import PlaneLayout
+from cadbuildr.fluids.models import PlaneLayout
 from cadbuildr.robotics.rc import LEAD_BEND_EST, RC_RECEIVERS, RECEIVER_PACKS
 
 from .pod import BOOM_SOCKET_EST, POD_WALL_EST, ServoTray, pod_radius

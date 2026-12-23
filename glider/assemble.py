@@ -10,7 +10,8 @@ from __future__ import annotations
 from types import SimpleNamespace
 
 from cadbuildr.foundation import Assembly
-from cadbuildr.fluids import (
+from cadbuildr.fluids import WingPanel
+from cadbuildr.fluids.models import (
     CARBON_TUBES,
     CarbonBoom,
     ControlHorn,
@@ -21,12 +22,11 @@ from cadbuildr.fluids import (
     Rudder,
     SparCap,
     Stabilizer,
-    WingPanel,
     outermost_hole,
     upper_surface_z,
     world_position,
 )
-from cadbuildr.fluids.rc_parts import (
+from cadbuildr.fluids.models.rc_parts import (
     ELEVATOR_CHORD_EST,
     HINGE_GAP_EST,
     PUSHROD_SLEEVE_EST,

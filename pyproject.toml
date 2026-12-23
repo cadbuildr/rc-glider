@@ -7,7 +7,7 @@ dependencies = [
     "cadbuildr-foundation>=0.4.0,<0.5.0",
     "cadbuildr-stdlib>=0.5.0",
     "cadbuildr-robotics>=0.1.0",
-    "cadbuildr-fluids>=0.1.0",
+    "cadbuildr-fluids>=0.4.0",
 ]
 
 [tool.setuptools]
@@ -18,7 +18,7 @@ packages = ["glider"]
 cadbuildr-foundation = ">=0.4.0,<0.5.0"
 cadbuildr-stdlib = ">=0.5.0"
 cadbuildr-robotics = ">=0.1.0"
-cadbuildr-fluids = ">=0.1.0"
+cadbuildr-fluids = ">=0.4.0"
 
 [tool.cadbuildr.project]
 template = "workshop"

@@ -1,6 +1,6 @@
 """3D view: fuselage pod with canopy hatch removed to show radio gear and nose ballast."""
 from cadbuildr.foundation import Assembly, show
-from cadbuildr.fluids import size_layout
+from cadbuildr.fluids.models import size_layout
 
 from glider import (
     add_ballast,
@@ -30,6 +30,8 @@ ref_tail = add_tail(ref, ref_pod, lay, BOOM)
 ref_gear = add_radio(ref, ref_pod, radio)
 items = mass_budget(lay, radio, ref_pod, ref_spar, ref_tail, ref_gear)
 
+# A layout holds its own tray part, which can sit in one assembly only.
+radio = radio_layout(lay, POD_D, SERVO, RECEIVER, PACK)
 pod_bay = Assembly()
 pod = add_pod(pod_bay, lay, radio, SECTION, BOOM)
 add_radio(pod_bay, pod, radio)
